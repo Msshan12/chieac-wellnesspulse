@@ -8,8 +8,9 @@ st.set_page_config(
 
 st.title("WellnessPulse Chicago")
 st.subheader("Client Retention Predictor")
-
-st.write(
-    "Upload your studio attendance data to understand retention "
-    "and identify clients who may need re-engagement."
-)
+data = st.file_uploader("Upload your studio attendance data to understand retention and identify clients who may need re-engagement.")
+if data is not None:
+    st.write(
+        "Upload your studio attendance data to understand retention "
+        "and identify clients who may need re-engagement."
+    )
