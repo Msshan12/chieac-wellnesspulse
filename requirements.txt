@@ -1,0 +1,12 @@
+pandas
+numpy
+duckdb
+scikit-learn
+streamlit
+plotly
+openpyxl
+faker
+pandera
+rapidfuzz
+lifelines
+pytest
