@@ -1,0 +1,4 @@
+Customer No;Customer;Appointment Date;Service/Class;Service Provider;Appointment Status
+001;Jamie Example;28-Sep-2025 06:00;Morning Flow;Sam Teacher;Show
+001;Jamie Example;03-Oct-2025 06:00;Morning Flow;Sam Teacher;Late Cancellation
+002;Alex Example;08-Oct-2025 06:00;Morning Flow;Sam Teacher;Missed

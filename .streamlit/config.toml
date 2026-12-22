@@ -1,0 +1,27 @@
+[theme]
+base = "light"
+primaryColor = "#126452"
+backgroundColor = "#f7f8f5"
+secondaryBackgroundColor = "#e9eeea"
+textColor = "#18352f"
+borderColor = "#dce4de"
+showWidgetBorder = true
+baseRadius = "medium"
+
+[theme.sidebar]
+backgroundColor = "#103e36"
+secondaryBackgroundColor = "#25584e"
+textColor = "#f2faf7"
+primaryColor = "#b9e9ce"
+borderColor = "#39635b"
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[server]
+headless = true
+disconnectedSessionTTL = 5
+
+[browser]
+gatherUsageStats = false

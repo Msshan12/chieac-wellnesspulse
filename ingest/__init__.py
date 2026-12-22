@@ -1,0 +1,1 @@
+"""Session-local attendance import."""

@@ -9,4 +9,7 @@ faker
 pandera
 rapidfuzz
 lifelines
+matplotlib
+scipy
+threadpoolctl
 pytest

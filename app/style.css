@@ -1,0 +1,39 @@
+.stMainBlockContainer {max-width: 1480px; padding: 3.8rem 4.2% 4rem}
+[data-testid="stHeader"] {background:transparent}
+.stMain h1 {letter-spacing:-1.3px; font-size:2.1rem; line-height:1.1; padding:0 0 4px}
+.stMain h2 {font-size:1.28rem; letter-spacing:-.4px; padding:0}
+.stMain h3 {font-size:1.1rem; padding:0}
+[data-testid="stSidebar"] {min-width:240px; max-width:270px}
+[data-testid="stSidebarUserContent"] {padding: 0 .4rem 1rem}
+[data-testid="stSidebar"] button {justify-content:flex-start; padding:.65rem .8rem; border:0; border-radius:10px}
+[data-testid="stSidebar"] button[kind="secondary"] {background:transparent}
+[data-testid="stSidebar"] button[kind="secondary"]:hover {background:#26574d; color:white}
+[data-testid="stSidebar"] button[kind="primary"] {background:#d6f6dd; color:#143e35}
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {gap:.42rem}
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {color:#c1d7d1}
+[data-testid="stSidebar"] hr {border-color:#386259; margin:.8rem 0}
+.stMain .st-key-linepanel, .stMain .st-key-mixpanel {background:white;border-radius:16px}
+.stMain [data-testid="stForm"] {background:white}
+.brand {font-weight:650; letter-spacing:-.8px; font-size:1.47rem; color:white; line-height:1.15}
+.brand span {color:#b9e9ce}
+.city {color:#b9e9ce;font-size:10px;font-weight:650;letter-spacing:3.5px;margin:6px 0 14px}
+.smallcap {color:#a3cabd; font-size:11px; font-weight:650; letter-spacing:1.7px; margin:12px 0 6px 12px}
+.eyebrow {font-size:11px; color:#417165; font-weight:650; letter-spacing:1.5px}
+.statgrid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:4px 0}
+.stat {background:white;border-radius:16px;border:1px solid #dfe6e0;padding:19px 20px}
+.stat:first-child {background:#e2f4ea;border-color:#c2e3d3;color:#104f40}
+.stat b {display:block;font-size:clamp(23px,2.4vw,36px);letter-spacing:-1.1px;line-height:1.5}
+.stat strong {font-size:14px;font-weight:550}
+.stat small {font-size:14px;line-height:1.4;display:block;color:#466459}
+.stMain [data-testid="stCaptionContainer"] p, .stMain [data-testid="stCaptionContainer"] {color:#516b65;opacity:1}
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] {color:#c1d7d1;opacity:1}
+@media (max-width:1050px) {
+  .stat {padding:14px}
+}
+@media (max-width:650px) {
+  .stMainBlockContainer {padding:4rem 1rem 2rem}
+  .statgrid {gap:8px;grid-template-columns:1fr}
+  .stat b {float:right;margin-left:8px;line-height:1.1}
+  .stat small {clear:both;padding-top:4px}
+  .stat strong {font-size:13px}
+}

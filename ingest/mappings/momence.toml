@@ -1,0 +1,13 @@
+[columns]
+client_id = ["Member ID", "Customer ID"]
+client_name = ["Member Name", "Customer Name"]
+visit_datetime = ["Session Start", "Session Date"]
+class_name = ["Session Name", "Session"]
+booking_status = ["Attendance Status", "Checked In"]
+instructor = ["Teacher Name"]
+
+[statuses]
+attended = ["checked in", "present"]
+early_cancel = ["cancelled early"]
+late_cancel = ["cancelled late"]
+no_show = ["absent"]

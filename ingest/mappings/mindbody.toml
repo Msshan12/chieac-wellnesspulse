@@ -1,0 +1,11 @@
+[columns]
+client_id = ["Client ID", "Client Unique ID"]
+visit_datetime = ["Visit Date", "Class Date"]
+class_name = ["Class Name", "Service"]
+instructor = ["Staff", "Teacher"]
+booking_status = ["Visit Status", "Signed In"]
+
+[statuses]
+attended = ["signed in", "completed"]
+late_cancel = ["late cancel"]
+no_show = ["no show"]

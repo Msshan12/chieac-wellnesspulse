@@ -1,0 +1,12 @@
+[columns]
+client_id = ["Customer No", "Customer Number"]
+client_name = ["Customer", "Client"]
+visit_datetime = ["Appointment Date", "Appointment Date/Time"]
+class_name = ["Service Name", "Service/Class"]
+booking_status = ["Appointment Status"]
+instructor = ["Service Provider"]
+
+[statuses]
+attended = ["show", "checked out"]
+no_show = ["missed", "no show"]
+late_cancel = ["late cancellation"]

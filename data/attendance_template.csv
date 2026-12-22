@@ -1,0 +1,4 @@
+Date,Time,Class,Instructor,Client Name,Client Email,Status,Location
+2026-04-10,08:00,Morning Flow,Sam Taylor,Alex Example,alex@example.com,attended,Main
+2026-04-17,08:00,Morning Flow,Sam Taylor,Alex Example,alex@example.com,late_cancel,Main
+2026-04-17,08:00,Morning Flow,Sam Taylor,Jamie Example,jamie@example.com,attended,Main
